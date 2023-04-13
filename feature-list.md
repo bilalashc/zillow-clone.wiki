@@ -24,5 +24,5 @@ Zillion, a Zillow clone, is an online platform for buying, selling, renting, and
 + User shall be able to search for listings based on an address, neighborhood, city, or ZIP code
 + User shall be able to filter listings by criteria such as price. 
 
-##7) Production README
+## 7) Production README
 
