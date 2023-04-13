@@ -8,4 +8,3 @@ Welcome to the Zillow_Clone wiki!
 + [Backend Routes](backend-routes)
 + [Sample State](sample-state)
 
-[Zillow Live Page]
