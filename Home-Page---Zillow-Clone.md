@@ -2,7 +2,7 @@ Welcome to the Zillow_Clone wiki!
 
 # Zillow Design Documents
 
-[Zillow Live Page](Currently Not Available)
+[Zillow Live Page]
 
 + [MVP List](mvp-list)
 + [Database Schema](schema)
