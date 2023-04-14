@@ -1,6 +1,6 @@
 # Postgres Database Schema
 
-## users
+## `users`
 
 | Tables   |      Are      |  Cool |
 |----------|:-------------:|------:|
