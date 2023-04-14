@@ -4,9 +4,10 @@
 
 | column name   |   data type   |  details |
 |---------------|:-------------:|---------:|
-| id            |  bigint       | $1600 |
-| col 2 is      |    centered   |   $12 |
-| col 3 is      | right-aligned |    $1 |
-| col 1 is      |  left-aligned | $1600 |
-| col 2 is      |    centered   |   $12 |
-| col 3 is      | right-aligned |    $1 |
+| `id`          |  bigint       |  not null, primary key |
+| `email`       |    string      | not null, indexed, unique |
+| `password_digest`| string     |  not null |
+| `session_token`  |  string | not null, indexed, unique |
+| `created_at`      |    datetime   |   not null |
+| `updated_at`   | datetime |    not null |
+
