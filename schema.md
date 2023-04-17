@@ -24,6 +24,7 @@
 | `address`        |  string       | not null, indexed, unique     |
 | `neighbourhood`  |  string       | not null, indexed             |
 | `city`           |  string       | not null, indexed             |
+| `state`          |  string       | not null, indexed             |
 | `ZIP code`       |  string       | not null, indexed, unique     |
 | `market_status`  |  boolean      | not null, indexed             |
 | `home_value`     |  integer      | not null, indexed             |
