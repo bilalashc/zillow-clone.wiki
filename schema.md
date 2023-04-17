@@ -22,7 +22,7 @@
 |------------------|:-------------:|-------------------------------|
 | `id`             |  bigint       | not null, primary key         |
 | `address`        |  string       | not null, indexed, unique     |
-| `neighbourhood`  |  string       | not null, indexed             |
+| `street`         |  string       | not null, indexed             |
 | `city`           |  string       | not null, indexed             |
 | `state`          |  string       | not null, indexed             |
 | `ZIP code`       |  string       | not null, indexed, unique     |
