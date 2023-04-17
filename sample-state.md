@@ -1,5 +1,5 @@
 ```JavaScript
 
-
-
-test
+entities {
+    
+}
