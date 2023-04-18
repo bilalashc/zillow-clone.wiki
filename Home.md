@@ -4,7 +4,7 @@ Welcome to the Zillow_Clone wiki!
 
 [Zillow Live Page]()
 
-+ [MVP List](mvp-list)
++ [MVP List](feature-list)
 + [Database Schema](schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
