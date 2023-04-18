@@ -1,7 +1,9 @@
-# HTML 
+# Backend Routes 
+
+## HTML 
 + `GET - StaticPagesController#FrontendIndex`
 
-# API Endpoints
+## API Endpoints
 
 `users`
 + `POST /api/users` - sign up a new user
