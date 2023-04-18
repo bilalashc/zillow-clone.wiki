@@ -22,6 +22,6 @@
 + `DELETE /api/listing/:id` - remove a listing
 
 `favorites`
-+ `POST /api/favorites` - add a new favorite listing
-+ `DELETE /api/favorites/:id` - remove a listing from favorites
-+ `GET /api/favorites` - retrieve a list of the current user's favorite properties
++ `POST /api/users/:user_id/favorites` - add a new favorite listing
++ `DELETE /api/users/:user_id/favorites/:id` - remove a listing from favorites
++ `GET /api/users/:user_id/favorites` - retrieve a list of the current user's favorite properties
