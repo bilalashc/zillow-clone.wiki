@@ -8,6 +8,6 @@ Welcome to the Zillow_Clone wiki!
 + [Database Schema](schema)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
-+ [Frontend Routes and Components](routes)
++ [Frontend Routes and Components](frontend-routes)
 
 
