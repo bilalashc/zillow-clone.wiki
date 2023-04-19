@@ -2,17 +2,21 @@
 
 * `/`
 	* `Splash`
-* `login`
+* `/login`
 	* `SessionForm`
-* `signup`
+* `/signup`
 	* `SessionForm`
+* `/users/:id/favorites`
+	* `ListingIndex`
+		* `ListingIndexItem`
 * `/feed`
 	* `ListingIndex`
-		* `ListingIndex`
+		* `ListingIndexItem`
 * `/listings/new`
 	* `ListingForm`
-* `/listings/:listingId`
+* `/listings/:id`
 	* `ListingShow`
 * `/listings/:listingId/edit`
 	* `ListingForm`
+
 
