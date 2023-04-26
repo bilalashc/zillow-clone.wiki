@@ -27,7 +27,7 @@
 | `state`          |  string       | not null, indexed             |
 | `ZIP code`       |  string       | not null, indexed, unique     |
 | `market_status`  |  boolean      | not null, indexed             |
-| `home_value`     |  integer      | not null, indexed             |
+| `home_price`     |  integer      | not null, indexed             |
 | `rent_estimate`  |  string       | not null, indexed             |
 | `home_overview`  |  text         | not null                      |
 | `author_id`      |  integer      | not null, indexed, foreign key|
